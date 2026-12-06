@@ -1,9 +1,0 @@
-{
-  "name": "Santa Tracker — Winter Village",
-  "short_name": "Santa Tracker",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#16834b",
-  "theme_color": "#0d693f",
-  "icons": []
-}
